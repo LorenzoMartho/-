@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Meu Amor!</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="welcome-screen" class="screen">
+        <div class="welcome-content">
+            <p class="cat-icon">🐈</p>
+            <h1>Hello <span class="love-word">My Love!</span></h1>
+            <p class="question">Do you want to see your gift?</p>
+            <div class="button-group">
+                <button id="yes-button" class="main-button">YES PLEASE</button>
+                <button id="no-button" class="main-button no-thanks">NO THANKS</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="rejection-screen" class="screen hidden">
+        <div class="rejection-content">
+            <p class="sad-icon">🥺</p>
+            <h1 class="rejection-title">I promise you'll like it</h1>
+            <div class="button-group">
+                <button id="try-again-button" class="main-button">TRY AGAIN</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="main-menu-screen" class="screen hidden">
+        <div class="menu-content">
+            <h2 class="title-menu">THESE ARE FOR YOU!</h2>
+            <p class="subtitle-menu">I hope you like it, I love you!</p>
+
+            <div class="gift-icons-grid">
+                <div class="gift-icon" onclick="showSection('memories-section')">
+                    <img src="img/icons/img.jpg" alt="Fotos" class="icon-img">
+                </div>
+                <div class="gift-icon" onclick="showSection('flowers-section')">
+                    <img src="img/icons/buq.jpg" alt="Buquê" class="icon-img">
+                </div>
+                <div class="gift-icon" onclick="showSection('song-section')">
+                    <img src="img/icons/cadeado.jpg" alt="Cadeados" class="icon-img">
+                </div>
+                <div class="gift-icon" onclick="showSection('message-section')">
+                    <img src="img/icons/carta.jpg" alt="Carta" class="icon-img">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="memories-section" class="content-section hidden">
+        <h2 class="section-title"></h2>
+
+        <div class="photo-gallery-7">
+
+            <div class="photo-polaroid photo-1">
+                <img src="img/1.jpg" alt="Foto 1" class="gallery-img">
+            </div>
+
+            <div class="photo-polaroid photo-2">
+                <img src="img/2.jpg" alt="Foto 2" class="gallery-img">
+            </div>
+
+            <div class="photo-polaroid photo-3">
+                <img src="img/3.jpg" alt="Foto 3" class="gallery-img">
+            </div>
+
+            <div class="photo-polaroid photo-4">
+                <img src="img/4.jpg" alt="Foto 4" class="gallery-img">
+            </div>
+
+            <div class="photo-polaroid photo-5">
+                <img src="img/5.jpg" alt="Foto 5" class="gallery-img">
+            </div>
+
+            <div class="photo-polaroid photo-6">
+                <img src="img/6.jpg" alt="Foto 6" class="gallery-img">
+            </div>
+
+        </div>
+        <button class="return-button" onclick="showSection('main-menu-screen')">RETURN</button>
+    </div>
+
+    <div id="flowers-section" class="content-section hidden">
+        <h2 class="section-title">Virtual Flowers</h2>
+        <div class="flower-content">
+            <img src="img/buq.jpg" alt="Buquê de Flores" class="flower-img">
+            <p class="flower-message">
+                Spending time with you is like receiving a surprise bouquet of the most beautiful tulips in the world...
+            </p>
+        </div>
+        <button class="return-button" onclick="showSection('main-menu-screen')">RETURN</button>
+    </div>
+
+    <div id="song-section" class="content-section hidden">
+        <h2 class="section-title">Song About You</h2>
+        <p class="song-intro">this song reminds me of you (>.<)< /p>
+                <div>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/yKNxeF4KMsY?autoplay=1"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <p class="song-details">Yellow - Coldplay</p>
+                <div class="secret-message-box">
+                    I Love You More Than All The Stars In The Sky
+                </div>
+                <button class="return-button" onclick="showSection('main-menu-screen')">RETURN</button>
+    </div>
+
+    <div id="message-section" class="content-section hidden">
+        <h2 class="section-title">Message for my love</h2>
+        <div class="long-message">
+            <p>HAPPY BIRTHDAY, MY LOVE!</p>
+            <p>
+                I dag e bursdagen din, å æ vil gratulér dæ for at du e den sterkaste jenta æ kjæm te å veit om.
+                Selv om du går gjønna alt du gjør, så gir du itj opp.
+                Å ta det med ro, for den smerten du føle no – den vil gå over!!
+                <p></p>
+                Æ vil at du ska veit at det alltid vil vær folk rundt dæ som e gla i dæ, bryr sæ om dæ, å som e der når
+                du træng nåkka.
+                <p></p>
+                Du e den første personen æ sjekke meldingan fra når æ våkne, å den siste før æ legg mæ.
+                Å du kan vær trygg på at en dag, da ska æ vær der 😉.
+                <p></p>
+                Æ vie det her brevet te dæ med heile hjertet mitt, for du e en av dem æ bryr mæ mest om.
+                <p></p>
+                Gratulere så mye med dagen, å håpe du kose dæ masse i dag med det du like best. 🥰🥰🥰❤❤❤
+            </p>
+            <p class="signature">I love you,<br>Francisco</p>
+        </div>
+        <button class="return-button" onclick="showSection('main-menu-screen')">RETURN</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
